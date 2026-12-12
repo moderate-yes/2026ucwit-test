@@ -206,7 +206,8 @@ h2 + h3 { padding-top: 0.25rem; }
 }
 
 /* proceedings download bar (program page) */
-.proc-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1rem;
-  margin: 0 0 1.5rem; padding: 0.9rem 1.2rem; background: #fff; border: 2px solid var(--dark-color); border-left-width: 0.5rem; }
-.proc-bar-label { font-weight: 700; font-size: 1.1rem; }
-.proc-bar .button { margin: 0; }
+.proc-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem;
+  margin: 0 -1rem 1rem; padding: 0.45rem 1.25rem; background: #fff; border-bottom: 3px solid var(--dark-color); }
+.proc-bar-label { font-weight: 700; font-size: 1rem; }
+.proc-bar .button { margin: 0; padding: 0.35rem 0.9rem; font-size: 0.9rem; border-width: 2px; }
+.proc-bar .button .icon { width: 1.2rem; height: 1.2rem; }
